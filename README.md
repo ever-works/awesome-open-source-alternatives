@@ -12,7 +12,7 @@ A curated directory of open-source projects that replace paid and proprietary so
 - [CRM & Sales (7)](#crm--sales)
 - [Customer Support (10)](#customer-support)
 - [Data & Databases (45)](#data--databases)
-- [Design & Media (27)](#design--media)
+- [Design & Media (28)](#design--media)
 - [Developer Tools (51)](#developer-tools)
 - [Finance & Accounting (11)](#finance--accounting)
 - [HR & Operations (11)](#hr--operations)
@@ -277,6 +277,7 @@ A curated directory of open-source projects that replace paid and proprietary so
 - [Navidrome](https://www.navidrome.org) - Music server that streams a personal library to Subsonic-compatible apps and a web player. ([Read more](/details/navidrome.md)) `Open Source` `Self-Hosted`
 - [OBS Studio](https://obsproject.com) - Software for recording and live streaming video with scenes, sources and plugins. ([Read more](/details/obs-studio.md)) `Open Source` `Self-Hosted`
 - [OpenShot](http://www.openshot.org) - Simple video editor with drag-and-drop timeline, transitions and titles. ([Read more](/details/openshot.md)) `Open Source` `Self-Hosted`
+- [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Open-source, agent-driven video editing toolkit for trimming clips, arranging scenes, adding captions, and rendering MP4 files. ([Read more](/details/orkas-videostudio.md)) `Open Source` `AI-Powered`
 - [Owncast](https://owncast.online) - Live video streaming server with a built-in web page and chat that you run yourself. ([Read more](/details/owncast.md)) `Open Source` `Self-Hosted`
 - [PeerTube](https://joinpeertube.org/) - Federated video hosting platform that uses peer-to-peer playback to lower bandwidth costs. ([Read more](/details/peertube.md)) `Open Source` `Self-Hosted`
 - [Penpot](https://penpot.app) - Browser-based design and prototyping tool using SVG as its native format, with real-time collaboration and developer handoff. ([Read more](/details/penpot.md)) `Open Source` `Self-Hosted`
