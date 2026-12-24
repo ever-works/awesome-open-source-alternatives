@@ -4,7 +4,7 @@ A curated directory of open-source projects that replace paid and proprietary so
 
 ## 📑 Table of Contents
 
-- [AI & Machine Learning (27)](#ai--machine-learning)
+- [AI & Machine Learning (28)](#ai--machine-learning)
 - [Analytics (25)](#analytics)
 - [Cloud & Infrastructure (31)](#cloud--infrastructure)
 - [CMS & Websites (35)](#cms--websites)
@@ -37,6 +37,7 @@ A curated directory of open-source projects that replace paid and proprietary so
 - [Jan](https://jan.ai/) - Desktop app that runs language models locally and can also connect to remote model providers. ([Read more](/details/jan.md)) `Open Source` `Self-Hosted` `AI-Powered` `Chat Interface`
 - [Khoj](https://khoj.dev) - Personal AI assistant that searches your notes and the web and can be self-hosted. ([Read more](/details/khoj.md)) `Open Source` `Self-Hosted` `AI-Powered`
 - [Kubeflow](https://www.kubeflow.org/) - Kubernetes toolkit for running machine learning workflows, notebooks and model serving. ([Read more](/details/kubeflow.md)) `Open Source` `Self-Hosted` `AI-Powered` `MLOps`
+- [kwant](https://kwant.si/) - Self-hosted team of AI agents in one Rust binary, positioned as an alternative to Grok Bot, Claude Duet and OpenAI Dots. Bots share chats, hand work to each other, run routines on a schedule and ask before risky steps. Free under AGPL-3.0; model use runs on your own accounts or API keys. ([Read more](/details/kwant.md)) `Open Source` `Self-Hosted` `AI-Powered`
 - [Label Studio](https://labelstud.io) - Data labeling tool for text, image, audio and video with configurable interfaces. ([Read more](/details/label-studio.md)) `Open Source` `Self-Hosted` `AI-Powered`
 - [Langfuse](https://langfuse.com) - Observability and prompt management for LLM applications with tracing, evaluations and datasets. ([Read more](/details/langfuse.md)) `Open Source` `Self-Hosted` `AI-Powered`
 - [LibreChat](https://librechat.ai/) - Chat application that unifies many AI providers with agents, file uploads and multi-user accounts. ([Read more](/details/librechat.md)) `Open Source` `Self-Hosted` `AI-Powered` `Chat Interface`
